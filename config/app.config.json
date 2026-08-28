@@ -1,0 +1,17 @@
+{
+  "jira": {
+    "baseUrl": "",
+    "defaultAuthMode": "pat-cloud",
+    "defaultProjectKey": ""
+    "token": "ATATT3xFfGF0NxybgVv84me5t9Sbmv4B07c5XEFAL4yoBGT09RmvzrTSU3Fu34SQKw8VHxQwf1-SmOWew3LMEvoNa-w77CuPnsZsw9RdsfJriYe0A3-7NXKmB9z8rK2Z6prbGjja23nf5XzQYnDTkzdGQjhWHXDd6TWc_LC7ctmh5IPrCLcUEFY=2BC2AB57"
+  },
+  "sso": {
+    "enabled": false,
+    "clientId": "",
+    "clientSecret": "",
+    "redirectUri": "http://localhost:8787/api/connect/sso/callback"
+  },
+  "refresh": {
+    "defaultIntervalSeconds": 30
+  }
+}
